@@ -10,7 +10,7 @@ Reginald Braithwaite ([@raganwald](https://github.com/raganwald)).
 If you want to find the factorial of an integer less than 171, then you don't
 need this module. Otherwise, you do need it:
 
-``` javascript
+```javascript
 var factorial = require('factorial');
 
 factorial(170);
@@ -33,17 +33,17 @@ described in Reginald's blog post, this problem is solved by using trampolines.
 
 ## Installation
 
-``` bash
+```bash
 $ npm install big-factorial
 ```
 
 ## API
 
-``` javascript
-var bigFactorial = require('big-factorial');
+```javascript
+import { bigFactorial } from 'big-factorial';
 ```
 
-### bigFactorial(value)
+### `bigFactorial(value: number | string)`
 
 Returns the factorial of `value` as a _bigInt_, where `value` is either a
 _Number_ or a _String_.
